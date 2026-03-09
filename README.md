@@ -13,7 +13,7 @@ The course has been delivered in multiple formats, including workshops, conferen
 
 ## Course Materials
 
-The worksheet used in the course activities is available as a Word document titled **`Worksheet`** within this repository. The worksheet is designed to guide participants through practical exercises and reflective prompts aligned with the four course modules.
+The worksheet used in the course activities is available as a Word document titled **`GenerativeAIforDataScienceWorksheet.docx`** within this repository. The worksheet is designed to guide participants through practical exercises and reflective prompts aligned with the four course modules.
 
 ## Online Course
 
